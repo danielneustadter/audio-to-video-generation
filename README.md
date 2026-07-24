@@ -1,5 +1,7 @@
 # Audio-to-Video Generation
 
+![Screenshot](docs/screenshot.png)
+
 Prototype web app that turns an audio file into a rendered video with audio-reactive visuals. All audio analysis happens client-side (browser `AudioContext` / `Audio` APIs in the `AudioAnalyzer` component via an `AudioProcessor` class), since those APIs are unavailable server-side.
 
 ## Stack
